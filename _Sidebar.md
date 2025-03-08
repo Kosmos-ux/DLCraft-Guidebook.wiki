@@ -1,5 +1,5 @@
 **Main Hub**
-- [Home Page](https://github.com/Kosmos-ux/DLCraft-Guidebook/wiki)
+- [Home Page](https://github.com/Kosmos-ux/DLCraft-Guidebook/wiki/DLCraft-Guidebook)
 - [Tips & Tricks](https://github.com/Kosmos-ux/DLCraft-Guidebook/wiki/Tips-&-Tricks)
 
 **Primary Info**
