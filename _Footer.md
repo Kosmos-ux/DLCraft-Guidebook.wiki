@@ -1,1 +1,0 @@
-Welcome to the DLCraft Guidebook! This guide is dedicated to help you understand how DLCraft and its features work. This guide is currently under construction, so stay tuned to see more.
