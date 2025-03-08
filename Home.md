@@ -1,1 +1,1 @@
-![DLCraft Guide](https://github.com/user-attachments/assets/ce495dd3-768e-404d-a9c3-330ce8fdf947) Welcome to the DLCraft Guidebook! This guide is dedicated to help you understand how DLCraft and its features work. Currently under construction.
+![DLCraft Guide](https://github.com/user-attachments/assets/ce495dd3-768e-404d-a9c3-330ce8fdf947) Welcome to the DLCraft Guidebook! This guide is dedicated to help you understand how DLCraft and its features work. Under construction.
