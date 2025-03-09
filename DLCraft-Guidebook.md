@@ -3,7 +3,7 @@
 
 # 
 
-**Description**
+**Description:**
 
 Welcome to the DLCraft Guidebook! This guide is dedicated to help you understand how DLCraft and its features work. This guide is currently under maintenance, so stay tuned to see more.
 
