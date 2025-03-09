@@ -3,12 +3,13 @@
 
 # 
 
-## Description
+**Description**
+
 Welcome to the DLCraft Guidebook! This guide is dedicated to help you understand how DLCraft and its features work. This guide is currently under maintenance, so stay tuned to see more.
 
 # 
 
-## Written by:
+**Written by:**
 - [Kira](https://www.curseforge.com/members/deadlite/projects) (Overseer)
 - [Qoffie](https://github.com/ZhyuroKun) (Supervisor)
 - [Kosmos](https://github.com/Kosmos-ux) (Main Author)
