@@ -21,7 +21,7 @@
 **Other Info**
 
 - [Brewing Guide](https://github.com/Kosmos-ux/DLCraft-Guidebook/wiki/Brewing-Guide)
-- [Events](https://github.com/Kosmos-ux/DLCraft-Guidebook/wiki/Events)
+- [Siege Events](https://github.com/Kosmos-ux/DLCraft-Guidebook/wiki/Siege-Events)
 - [Magic & Spells](https://github.com/Kosmos-ux/DLCraft-Guidebook/wiki/Magic-&-Spells)
 - [Other Features](https://github.com/Kosmos-ux/DLCraft-Guidebook/wiki/Other-Features)
 - [Taming & Whistles](https://github.com/Kosmos-ux/DLCraft-Guidebook/wiki/Taming-&-Whistles)
