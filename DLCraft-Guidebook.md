@@ -1,8 +1,9 @@
 ![DLCraft Guide](https://github.com/user-attachments/assets/ce495dd3-768e-404d-a9c3-330ce8fdf947) 
-**Thumbnail made by:** [Kosmos]()
+**Thumbnail made by:** [Kosmos](https://github.com/Kosmos-ux)
 
 # 
 
+**Description**
 Welcome to the DLCraft Guidebook! This guide is dedicated to help you understand how DLCraft and its features work. This guide is currently under maintenance, so stay tuned to see more.
 
 # 
