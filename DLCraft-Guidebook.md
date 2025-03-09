@@ -3,8 +3,7 @@
 
 # 
 
-### We will cover everything you need to know about the addonpack!
-Currently, it's under construction! So stay tune!
+Welcome to the DLCraft Guidebook! This guide is dedicated to help you understand how DLCraft and its features work. This guide is currently under maintenance, so stay tuned to see more.
 
 # 
 
