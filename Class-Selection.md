@@ -1,9 +1,6 @@
 # Classes
-Each classes has their own unique set of starter equipments & skills that will be received upon confirmed selection.
+Each classes has their own unique set of starter equipment & skills that will be received upon a confirmed selection.
 ## Classes:
-
-Here, let's break down each classes including their unique set of starter equipments & skills! Each classes has their own unique set of starter equipments & skills that will be received upon confirming your selection.
-***
 
 Here, let's break down each class including their unique set of starter equipments & skills!
 
