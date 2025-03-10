@@ -3,7 +3,6 @@ On this page, we will break down each class including its equipment and skills t
 
 ### Knight:
 <details>
-<summary>Knight</summary>
 <summary>[Expand]</summary>
 
 - Tools:
@@ -25,7 +24,6 @@ On this page, we will break down each class including its equipment and skills t
 
 ### Magician:
 <details>
-<summary>Magician</summary>
 <summary>[Expand]</summary>
 
 - Tools:
@@ -46,7 +44,6 @@ On this page, we will break down each class including its equipment and skills t
 
 ### Barbarian:
 <details>
-<summary>Barbarian</summary>
 <summary>[Expand]</summary
 
 - Tools:
@@ -67,7 +64,6 @@ On this page, we will break down each class including its equipment and skills t
 
 ### Hunter:
 <details>
-<summary>Hunter</summary>
 <summary>[Expand]</summary>
 
 - Tools:
@@ -88,7 +84,6 @@ On this page, we will break down each class including its equipment and skills t
 
 ### Soldier:
 <details>
-<summary>Soldier</summary>
 <summary>[Expand]</summary>
 
 - Tools:
