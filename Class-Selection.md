@@ -20,6 +20,7 @@ Here, let's break down each class including their unique set of starter equipmen
   - Combat: 4
   - Defense: 4
   - Weaponry: 2
+</details>
 
 #
 
@@ -34,6 +35,7 @@ Here, let's break down each class including their unique set of starter equipmen
   - Vitality: 9
   - Combat: 2
   - Ender: 8
+</details>
 
 #
 
@@ -46,6 +48,7 @@ Here, let's break down each class including their unique set of starter equipmen
 
 - Skills Acquired:
   - Vitality: 13
+</details>
 
 #
 
@@ -60,6 +63,7 @@ Here, let's break down each class including their unique set of starter equipmen
   - Vitality: 11
   - Defense: 1
   - Weaponry: 8
+</details>
 
 #
 
@@ -75,3 +79,4 @@ Here, let's break down each class including their unique set of starter equipmen
   - Combat: 2
   - Defense: 2
   - Weaponry: 2
+</details>
