@@ -38,3 +38,5 @@ On this page, we will break down each class including its equipment and skills t
 | Weaponry | 2 | 0 | 0 | 8 | 2 |
 
 </details>
+
+.
