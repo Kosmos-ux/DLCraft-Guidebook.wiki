@@ -32,7 +32,7 @@ These are the skills you get after choosing a class.
 
 <details>
 
- | Knight | Magician | Barbarian | Hunter | Soldier |
+Empty | Knight | Magician | Barbarian | Hunter | Soldier |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Vitality | 10 | 9 | 13 | 11 | 12 |
 | Husbandry | 0 | 0 | 0 | 0 | 0 |
