@@ -9,4 +9,4 @@
 #
 
 >[!TIP] 
->Although patches of gravel / clay / dirt in the stone are maybe useless they're valuable spots that should be dig up using shovels , who knows what ore or valuables could be underneath them patches
+>Although patches of gravel / clay / dirt in the stone are maybe useless on the surface but they're valuable spots that should be dig up using shovels , who knows what ore or valuables could be underneath them patches
