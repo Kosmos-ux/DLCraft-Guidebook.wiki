@@ -37,6 +37,4 @@ On this page, we will break down each class including its equipment and skills t
 | Ender | 0 | 8 | 0 | 0 | 0 |
 | Weaponry | 2 | 0 | 0 | 8 | 2 |
 
-</details>
-
 .
