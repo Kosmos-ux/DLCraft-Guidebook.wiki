@@ -28,9 +28,7 @@ On this page, we will break down each class including its equipment and skills t
 
 ### Skill Acquirements:
 
-These are the skills you get after choosing a class.
-
-<details>
+Here are the skills you get for each class.
 
 Empty | Knight | Magician | Barbarian | Hunter | Soldier |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -41,5 +39,3 @@ Empty | Knight | Magician | Barbarian | Hunter | Soldier |
 | Mining | 0 | 0 | 0 | 0 | 0 |
 | Ender | 0 | 8 | 0 | 0 | 0 |
 | Weaponry | 2 | 0 | 0 | 8 | 2 |
-
-.
