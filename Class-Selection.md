@@ -2,40 +2,106 @@
 On this page, we will break down each class including its equipment and skills that will be received upon a confirmed selection.
 
 ### Knight:
-- Upon choosing this class, the player will be granted a wooden sabre with a chainmail helmet and chainmail chestplate.
+<details>
+<summary>Knight</summary>
+<summary>[Expand]</summary>
+
+- Tools:
+  - Wooden Sabre
+- Armor:
+  - Chainmail Helmet
+  - Chainmail Chestplate
+- Skills:
+  - Vitality: 10
+  - Husbandry: 0
+  - Combat: 4
+  - Defense: 4
+  - Mining: 0
+  - Ender: 0
+  - Weaponry: 2
+</details>
 
 #
 
-### Magician
-- Upon choosing this class, the player will be granted a wooden bo with leather leggings.
+### Magician:
+<details>
+<summary>Magician</summary>
+<summary>[Expand]</summary>
+
+- Tools:
+  - Wooden Bo
+- Armor:
+  - Leather Leggings
+- Skills:
+  - Vitality: 9
+  - Husbandry: 0
+  - Combat: 2
+  - Defense: 0
+  - Mining: 0
+  - Ender: 8
+  - Weaponry: 0
+</details>
 
 #
 
-### Barbarian
-- Upon choosing this class, the player will be granted a stubbed club with leather leggings.
+### Barbarian:
+<details>
+<summary>Barbarian</summary>
+<summary>[Expand]</summary
+
+- Tools:
+  - Stubbed Club
+- Armor:
+  - Leather Leggings
+- Skills:
+  - Vitality: 13
+  - Husbandry: 0
+  - Combat: 0
+  - Defense: 0
+  - Mining: 0
+  - Ender: 0
+  - Weaponry: 0
+</details>
 
 #
 
 ### Hunter:
-- Upon choosing this class, the player will be granted a wooden battle axe with a leather chestplate.
+<details>
+<summary>Hunter</summary>
+<summary>[Expand]</summary>
+
+- Tools:
+  - Wooden Battle Axe
+- Armor:
+  - Leather Chestplate
+- Skills:
+  - Vitality: 11
+  - Husbandry: 0
+  - Combat: 0
+  - Defense: 1
+  - Mining: 0
+  - Ender: 0
+  - Weaponry: 8
+</details>
 
 #
 
 ### Soldier:
-- Upon choosing this class, the player will be granted a wooden sabre with a leather helmet and leather leggings.
+<details>
+<summary>Soldier</summary>
+<summary>[Expand]</summary>
 
-#
-
-### Skill Acquirements:
-
-Here are the skills you get for each class.
-
-Empty | Knight | Magician | Barbarian | Hunter | Soldier |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Vitality | 10 | 9 | 13 | 11 | 12 |
-| Husbandry | 0 | 0 | 0 | 0 | 0 |
-| Combat | 4 | 2 | 0 | 0 | 2 |
-| Defense | 4 | 0 | 0 | 1 | 2 |
-| Mining | 0 | 0 | 0 | 0 | 0 |
-| Ender | 0 | 8 | 0 | 0 | 0 |
-| Weaponry | 2 | 0 | 0 | 8 | 2 |
+- Tools:
+  - Wooden Sabre
+- Armor:
+  - Leather Helmet
+  - Leather Leggings
+- Skills:
+  - Vitality: 12
+  - Husbandry: 0
+  - Combat: 2
+  - Defense: 2
+  - Mining: 0
+  - Ender: 0
+  - Weaponry: 2
+</details>
