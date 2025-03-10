@@ -27,6 +27,11 @@ On this page, we will break down each class including its equipment and skills t
 #
 
 ### Skill Acquirements:
+
+These are the skills you get after choosing a class.
+
+<details>
+
  | Knight | Magician | Barbarian | Hunter | Soldier |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Vitality | 10 | 9 | 13 | 11 | 12 |
