@@ -1,4 +1,4 @@
-(https://files.fm/u/ufwhf8q7sa)
+(https://github.com/user-attachments/assets/531ebd3c-7b83-44fc-989c-79bc4da95834)
 On this page, we will break down each class including its equipment and skills that will be received upon a confirmed selection.
 
 ### Knight:
