@@ -1,4 +1,5 @@
-On this page, we will break down how to get each eye required to get to the End. These eyes can be crafted, obtained from mobs, or found in structures.
+On this page, we will break down how to get each eye required to get to the End. These eyes can be obtained from mobs
+or found in structures.
 
 ### Eye of Ankh:
 <details>
@@ -60,7 +61,7 @@ Can be found in ancient cities.
 <summary>[Expand]</summary>
 
 ![IMG_1443](https://github.com/user-attachments/assets/be32ae28-94b0-4d4b-9e55-562cbd4b6d9f)
-Can be obtained from defeating elder guardians.
+Obtained from defeating elder guardians.
 > _"It still emits portions of its laser."_
 </details>
 
@@ -93,7 +94,7 @@ Can be found in bastion remnants.
 <summary>[Expand]</summary>
 
 ![IMG_1447](https://github.com/user-attachments/assets/72a45c80-5351-412e-a9c8-f74b3af28b0e)
-Can be obtained by defeating the Wither.
+Obtained by defeating the Wither.
 > _"The carnage has been brought to an end."_
 </details>
 
