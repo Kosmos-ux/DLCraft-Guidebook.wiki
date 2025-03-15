@@ -62,7 +62,7 @@ Can be found in ancient cities.
 
 ![IMG_1443](https://github.com/user-attachments/assets/be32ae28-94b0-4d4b-9e55-562cbd4b6d9f)
 Obtained from defeating elder guardians.
-> _"It still emits portions of its laser."_
+> _"It still emits fragments of its laser."_
 </details>
 
 #
