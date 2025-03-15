@@ -29,7 +29,7 @@ Can be found in igloos.
 
 ![IMG_1444](https://github.com/user-attachments/assets/74f0d43f-cd68-41f5-9594-4a4da8e5f0cd)
 Can be found in jungle temples.
-> _"A relic that may have belonged to an ancient civilization with modern technology."_
+> _"Relic that may have belonged to an ancient civilization with modern technology."_
 </details>
 
 #
