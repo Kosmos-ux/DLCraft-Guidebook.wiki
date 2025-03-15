@@ -72,7 +72,7 @@ Can be obtained from defeating elder guardians.
 
 ![IMG_1445](https://github.com/user-attachments/assets/de440b00-9bf7-4384-9930-20fb1fe763e1)
 Can be found in nether fortresses.
-> _"Only a few could endure its menacing stare."_
+> _"Only a few could endure its evil stare."_
 </details>
 
 #
@@ -94,7 +94,7 @@ Can be found in bastion remnants.
 
 ![IMG_1447](https://github.com/user-attachments/assets/72a45c80-5351-412e-a9c8-f74b3af28b0e)
 Can be obtained by defeating the Wither.
-> _"The destruction has been brought to an end."_
+> _"The wreckage has been brought to an end."_
 </details>
 
 #
