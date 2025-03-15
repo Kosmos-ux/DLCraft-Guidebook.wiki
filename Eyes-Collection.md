@@ -105,6 +105,7 @@ Obtained by defeating the Wither.
 <summary>[Expand]</summary>
 
 ![IMG_1436](https://github.com/user-attachments/assets/4127c46a-48e8-4de9-b363-ab99c300697f)
+
 Once every eye has been gathered, merge them into eyes of ender. Once crafted, use these eyes to find your way to the End.
 </details>
 
