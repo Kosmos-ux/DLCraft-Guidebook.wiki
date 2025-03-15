@@ -94,7 +94,7 @@ Can be found in bastion remnants.
 
 ![IMG_1447](https://github.com/user-attachments/assets/72a45c80-5351-412e-a9c8-f74b3af28b0e)
 Can be obtained by defeating the Wither.
-> _"The wreckage has been brought to an end."_
+> _"The carnage has been brought to an end."_
 </details>
 
 #
