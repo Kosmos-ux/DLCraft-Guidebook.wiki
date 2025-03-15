@@ -28,7 +28,7 @@ Can be found in igloos.
 
 ![IMG_1444](https://github.com/user-attachments/assets/74f0d43f-cd68-41f5-9594-4a4da8e5f0cd)
 Can be found in jungle temples.
-> _"A relic that once belonged to an ancient civilization with modern technology."_
+> _"A relic that showed evidence to an ancient civilization with modern technology."_
 </details>
 
 #
@@ -39,7 +39,7 @@ Can be found in jungle temples.
 
 ![IMG_1441](https://github.com/user-attachments/assets/790c77b0-3241-49e7-9dea-241a41e4b18c)
 Can be found in buried treasure.
-> _"Remains of what once lived in the depths of the sea."_
+> _"Remains of what once lived in the sea."_
 </details>
 
 #
@@ -72,7 +72,7 @@ Can be obtained from defeating elder guardians.
 
 ![IMG_1445](https://github.com/user-attachments/assets/de440b00-9bf7-4384-9930-20fb1fe763e1)
 Can be found in nether fortresses.
-> _"Only a few could endure its malevolent stare."_
+> _"Only a few could endure its menacing stare."_
 </details>
 
 #
@@ -94,7 +94,7 @@ Can be found in bastion remnants.
 
 ![IMG_1447](https://github.com/user-attachments/assets/72a45c80-5351-412e-a9c8-f74b3af28b0e)
 Can be obtained by defeating the Wither.
-> _"The devastation has been brought to an end."_
+> _"The destruction has been brought to an end."_
 </details>
 
 #
