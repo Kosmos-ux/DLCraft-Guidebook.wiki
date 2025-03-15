@@ -31,6 +31,8 @@ Can be found in jungle temples.
 > _"Evidence of an ancient civilization with modern technology."_
 </details>
 
+#
+
 ### Eye of Kraken:
 <details>
 <summary>[Expand]</summary>
@@ -113,6 +115,7 @@ Once every eye has been gathered, merge them into eyes of ender. Once crafted, u
 
 ![IMG_1450](https://github.com/user-attachments/assets/0ccc7539-02f8-4cb0-bb88-d295c5e66e69)
 Used for crafting end crystals & ender chests.
-![IMG_1438](https://github.com/user-attachments/assets/9853e952-e8d8-40d8-873c-d28848433eba)
 > _"What potential did this eye once behold?"_
+
+![IMG_1438](https://github.com/user-attachments/assets/9853e952-e8d8-40d8-873c-d28848433eba)
 </details>
