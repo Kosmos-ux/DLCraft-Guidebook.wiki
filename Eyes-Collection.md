@@ -5,7 +5,8 @@ On this page, we will break down how to get each eye required to get to the End.
 <summary>[Expand]</summary>
 
 ![IMG_1439](https://github.com/user-attachments/assets/5d7e0bf2-b1f8-4e10-a467-f2503b1567cf)
-- Can be found in desert temples.
+Can be found in desert temples.
+> "Once belonged to the god of desert."
 </details>
 
 #
