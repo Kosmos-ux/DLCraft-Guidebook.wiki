@@ -37,7 +37,7 @@ Can be found in jungle temples.
 
 ![IMG_1441](https://github.com/user-attachments/assets/790c77b0-3241-49e7-9dea-241a41e4b18c)
 Can be found in buried treasure.
-> _"Remains of what once lived in the depths of the sea"_
+> _"Remains of what once lived in the depths of the sea."_
 </details>
 
 #
@@ -70,7 +70,7 @@ Can be obtained from defeating elder guardians.
 
 ![IMG_1445](https://github.com/user-attachments/assets/de440b00-9bf7-4384-9930-20fb1fe763e1)
 Can be found in nether fortresses.
-> _"Only few could endure its malevolent stare."_
+> _"Only a few could endure its malevolent stare."_
 </details>
 
 #
@@ -97,11 +97,22 @@ Can be obtained by defeating the Wither.
 
 #
 
+### Eye of Ender:
+<details>
+<summary>[Expand]</summary>
+
+![IMG_1436](https://github.com/user-attachments/assets/4127c46a-48e8-4de9-b363-ab99c300697f)
+Once every eye has been gathered, merge them into eyes of ender. Once crafted, use these eyes to find your way to the End.
+</details>
+
+#
+
 ### Eye of Void:
 <details>
 <summary>[Expand]</summary>
 
-![IMG_1441](https://github.com/user-attachments/assets/790c77b0-3241-49e7-9dea-241a41e4b18c)
+![IMG_1450](https://github.com/user-attachments/assets/0ccc7539-02f8-4cb0-bb88-d295c5e66e69)
 Used for crafting end crystals & ender chests.
-> _"Remains of what once lived in the depths of the sea"_
+> _"What power did this eye once behold?"_
+![IMG_1438](https://github.com/user-attachments/assets/9853e952-e8d8-40d8-873c-d28848433eba)
 </details>
