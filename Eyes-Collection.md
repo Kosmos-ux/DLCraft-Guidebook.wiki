@@ -84,7 +84,7 @@ Can be found in nether fortresses.
 
 ![IMG_1446](https://github.com/user-attachments/assets/b02ea9b5-560a-4718-b82f-3e2391c4b13f)
 Can be found in bastion remnants.
-> _"Its tears can freeze an entire sea of lava."_
+> _"the tears of a thousand sorry souls could freeze the ocean of inferno."_
 </details>
 
 #
