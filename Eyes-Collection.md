@@ -51,7 +51,7 @@ Can be found in buried treasure.
 
 ![IMG_1442](https://github.com/user-attachments/assets/7dfa20d6-a660-47d2-9996-d8d84130a0b9)
 Can be found in ancient cities.
-> _"Better to keep this away from its owner."_
+> _You're not supposed to be here ,and you know it."_
 </details>
 
 #
@@ -73,7 +73,7 @@ Obtained from defeating elder guardians.
 
 ![IMG_1445](https://github.com/user-attachments/assets/de440b00-9bf7-4384-9930-20fb1fe763e1)
 Can be found in nether fortresses.
-> _"Only a few could endure its sinful gaze."_
+> _"the sins of greed fueled it's lust for power."_
 </details>
 
 #
@@ -95,7 +95,7 @@ Can be found in bastion remnants.
 
 ![IMG_1447](https://github.com/user-attachments/assets/72a45c80-5351-412e-a9c8-f74b3af28b0e)
 Obtained by defeating the Wither.
-> _"The carnage has been brought to an end."_
+> _"you can feel your fate wither upon it's gaze."_
 </details>
 
 #
