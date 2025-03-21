@@ -17,7 +17,7 @@ Can be found in desert temples.
 <summary>[Expand]</summary>
 
 ![IMG_1440](https://github.com/user-attachments/assets/4ff67a23-a68b-4492-924d-771cbe5a58ee)
-Can be found in igloos.
+Can be found in [igloos](https://minecraft.wiki/w/Igloo)
 > _"Once buried in ice thousands of years ago."_
 </details>
 
@@ -39,7 +39,7 @@ Can be found in jungle temples.
 <summary>[Expand]</summary>
 
 ![IMG_1441](https://github.com/user-attachments/assets/790c77b0-3241-49e7-9dea-241a41e4b18c)
-Can be found in buried treasure.
+Can be found in [buried treasure](https://minecraft.wiki/w/Buried_Treasure).
 > _"Remains of what once lived in the sea."_
 </details>
 
@@ -50,7 +50,7 @@ Can be found in buried treasure.
 <summary>[Expand]</summary>
 
 ![IMG_1442](https://github.com/user-attachments/assets/7dfa20d6-a660-47d2-9996-d8d84130a0b9)
-Can be found in ancient cities.
+Can be found in [ancient cities](https://minecraft.wiki/w/Ancient_City).
 > _You're not supposed to be here ,and you know it."_
 </details>
 
@@ -61,7 +61,7 @@ Can be found in ancient cities.
 <summary>[Expand]</summary>
 
 ![IMG_1443](https://github.com/user-attachments/assets/be32ae28-94b0-4d4b-9e55-562cbd4b6d9f)
-Obtained from defeating elder guardians.
+Obtained from defeating elder guardians which can be found in the [ocean monuments](https://minecraft.wiki/w/Ocean_Monument)
 > _"It still emits fragments of its laser."_
 </details>
 
@@ -72,7 +72,7 @@ Obtained from defeating elder guardians.
 <summary>[Expand]</summary>
 
 ![IMG_1445](https://github.com/user-attachments/assets/de440b00-9bf7-4384-9930-20fb1fe763e1)
-Can be found in nether fortresses.
+Can be found in [nether fortresses](https://minecraft.wiki/w/Nether_Fortress).
 > _"the sins of the ancient past sends a crawling chill down your spine."_
 </details>
 
@@ -83,7 +83,7 @@ Can be found in nether fortresses.
 <summary>[Expand]</summary>
 
 ![IMG_1446](https://github.com/user-attachments/assets/b02ea9b5-560a-4718-b82f-3e2391c4b13f)
-Can be found in bastion remnants.
+Can be found in [bastion remnants](https://minecraft.wiki/w/Bastion_Remnant).
 > _"the tears of a thousand souls couldn't wash their sins away."_
 </details>
 
